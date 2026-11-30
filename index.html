@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daulix: Software and IT services</title>
+  <meta name="description" content="Daulix builds websites, apps and internal tools for businesses, and takes care of the IT behind them: setup, cloud, automation and support.">
+  <meta name="theme-color" content="#111110">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Ctext x='16' y='23' font-family='Arial Black,sans-serif' font-weight='900' font-size='19' text-anchor='middle' fill='%23EAE6DE'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (!sessionStorage.getItem('daulix-seen') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('is-loading');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <!-- Loader (decorative) -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="meta-row">
+      <div><b>Daulix</b><span>Software &amp; IT</span></div>
+      <div><b>Build · Run</b><span>Two halves</span></div>
+      <div><b>One partner</b><span>From code to support</span></div>
+      <div class="ta-r"><b>Your time</b><span data-clock>--:--</span></div>
+    </div>
+    <div class="loader-word"><span>D</span><span>A</span><span>U</span><span>L</span><span>I</span><span>X</span></div>
+    <div class="meta-row">
+      <div><b>Booting</b><span>daulix.site</span></div>
+      <div><span>index.html · styles.css</span><span>script.js · field.js</span></div>
+      <div></div>
+      <div class="ta-r"><b>Loading</b><span><span id="loader-count">000</span> / 100</span></div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 15V5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- Header: four mono columns, blend mode difference -->
+  <header class="header" id="header">
+    <a class="h-col h-brand" href="#top" aria-label="Daulix, back to top"><b>Daulix</b><span>Software &amp; IT services</span></a>
+    <nav class="h-col h-nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="h-col h-status"><b>Status</b><span><i class="live-dot" aria-hidden="true"></i>Taking on new projects</span></div>
+    <div class="h-col h-right">
+      <b>Your time <span data-clock>--:--</span></b>
+      <a href="#contact">Start a project +</a>
+    </div>
+  </header>
+
+  <a class="side-tab" href="#contact"><span class="side-tab-mark" aria-hidden="true">D.</span><span class="side-tab-text">Start a project</span></a>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero band-ink" id="top" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="visually-hidden">Daulix: software and IT services. Technology that simply works for your business.</h1>
+      <div class="hero-word-wrap" aria-hidden="true">
+        <div class="hero-word" id="hero-word"><span>D</span><span>A</span><span>U</span><span>L</span><span>I</span><span>X</span></div>
+      </div>
+      <div class="meta-row hero-foot">
+        <div><b>Technology that</b><span>simply works for your business</span></div>
+        <div><b>01 Build</b><span>Websites · Apps · Automation</span></div>
+        <div><b>02 Run</b><span>IT setup · Cloud · Support</span></div>
+        <div class="ta-r"><a href="#statement" class="scroll-cue"><b>Scroll</b><span>↓ to begin</span></a></div>
+      </div>
+    </section>
+
+    <!-- 01 STATEMENT -->
+    <section class="statement band-paper lines" id="statement" aria-labelledby="statement-title">
+      <div class="section-bar"><span><b>01</b> / 07 · Statement</span><span>Build · Run</span></div>
+      <h2 class="statement-text" id="statement-title">
+        We don't just build
+        <span class="pill pill-code" aria-hidden="true"><span class="pill-in"><code>&lt;app/&gt;</code><i class="caret"></i></span></span>
+        software. We keep it
+        <span class="pill pill-live" aria-hidden="true"><span class="pill-in"><i class="live-dot"></i>live</span></span>
+        and running, long after
+        <span class="pill pill-pulse" aria-hidden="true"><span class="pill-in"><svg viewBox="0 0 120 24" preserveAspectRatio="none"><path d="M0 12h30l6-9 8 18 8-14 5 5h63" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg></span></span>
+        launch.
+      </h2>
+      <div class="meta-row statement-foot">
+        <div><b>Build</b><span>Websites, apps, tools</span><b class="mt">Run</b><span>Setup, cloud, support</span></div>
+        <p class="span-2">Daulix builds websites, apps and internal tools, and takes care of the IT behind them. One partner from the first line of code to the day something needs fixing, so nothing falls between two suppliers.</p>
+        <div class="ta-r"><span>Statement_01</span></div>
+      </div>
+    </section>
+
+    <!-- 02 MANIFESTO -->
+    <section class="manifesto band-ink" aria-labelledby="manifesto-title">
+      <canvas class="field" id="field" aria-hidden="true"></canvas>
+      <div class="section-bar"><span><b>02</b> / 07 · Manifesto</span><span>Build — Launch — Maintain</span></div>
+      <h2 class="manifesto-text" id="manifesto-title">Software is not a launch.<br><em>It's a promise to keep it working.</em></h2>
+      <div class="meta-row manifesto-foot">
+        <div><b>Signal_field.js</b><span>Drawn live in your browser</span></div>
+        <div><span>No stock photos.</span><span>Everything here is made.</span></div>
+        <div></div>
+        <div class="ta-r"><b>Build</b><span>→ Run → Repeat</span></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Websites</span><i>✦</i><span>Web apps</span><i>✦</i><span>Automation</span><i>✦</i><span>IT setup</span><i>✦</i><span>Cloud &amp; hosting</span><i>✦</i><span>Support</span><i>✦</i>
+        <span>Websites</span><i>✦</i><span>Web apps</span><i>✦</i><span>Automation</span><i>✦</i><span>IT setup</span><i>✦</i><span>Cloud &amp; hosting</span><i>✦</i><span>Support</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- 03 PROBLEMS -->
+    <section class="problems band-paper lines" aria-labelledby="problems-title">
+      <div class="section-bar"><span><b>03</b> / 07 · Sound familiar?</span><span>Four common problems</span></div>
+      <div class="split">
+        <h2 id="problems-title" class="reveal-up">Most businesses don't need <em>more</em> tech.<br>They need tech that works.</h2>
+        <ol class="problem-list">
+          <li><span>i.</span>Your website is out of date, and changing it feels like a project.</li>
+          <li><span>ii.</span>Repetitive admin eats hours that should go into real work.</li>
+          <li><span>iii.</span>Your tech is spread across different people, and nobody owns the whole picture.</li>
+          <li><span>iv.</span>When something breaks, you're not sure who to call.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 BY NUMBER -->
+    <section class="numbers band-paper lines" aria-labelledby="numbers-title">
+      <div class="section-bar"><span><b>04</b> / 07 · By number</span><span>Counted, not estimated</span></div>
+      <div class="split">
+        <div>
+          <h2 id="numbers-title">Daulix,<br><em>by number.</em></h2>
+          <p class="lead">No inflated stats. Just how the work is organised, counted from this page.</p>
+        </div>
+        <ul class="num-list">
+          <li><span class="num-label">Services across build and run</span><span class="num" data-count="6">6</span></li>
+          <li><span class="num-label">Steps from first email to launch</span><span class="num" data-count="4">4</span></li>
+          <li><span class="num-label">Halves: build it, then run it</span><span class="num" data-count="2">2</span></li>
+          <li class="num-hero"><span class="num-label">Partner for all of it.<br>One point of contact.</span><span class="num" data-count="1">1</span></li>
+        </ul>
+      </div>
+      <div class="meta-row numbers-foot">
+        <div><span>The whole studio in four lines</span></div>
+        <div></div><div></div>
+        <div class="ta-r"><span>Numbers_04</span></div>
+      </div>
+    </section>
+
+    <!-- 05 SERVICES -->
+    <section class="services band-ink" id="services" aria-labelledby="services-title">
+      <div class="section-bar"><span><b>05</b> / 07 · Services</span><span>06 services · 02 halves</span></div>
+      <div class="services-head">
+        <h2 id="services-title">Build it well.<br><em>Keep it running.</em></h2>
+        <p class="lead">Six services in two halves. Each one is something Daulix can do on its own or as part of a bigger project.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="plate">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="24" y="40" width="152" height="160"/><path d="M24 58h152"/><circle cx="34" cy="49" r="2.5"/><circle cx="43" cy="49" r="2.5"/><circle cx="52" cy="49" r="2.5"/><path d="M40 82h88M40 94h64"/><rect x="40" y="110" width="120" height="54"/><path d="M40 178h40M90 178h40"/></g><rect x="40" y="110" width="120" height="54" fill="var(--accent-on-ink)" opacity=".18"/><path d="M40 82h88" stroke="var(--accent-on-ink)" stroke-width="2"/></svg>
+          </div>
+          <div class="card-cap"><span>01 · Build</span><span>Websites.svg</span></div>
+          <h3>Websites</h3>
+          <p>Fast, clear sites that work on every screen and are easy to update.</p>
+          <ul><li>Business and portfolio sites</li><li>Landing pages for launches</li><li>Redesigns of existing sites</li><li>Content you can edit yourself</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="plate">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="20" y="44" width="160" height="152"/><path d="M60 44v152"/><path d="M30 64h20M30 78h20M30 92h20M30 106h20"/><rect x="72" y="58" width="44" height="34"/><rect x="124" y="58" width="44" height="34"/><rect x="72" y="104" width="96" height="76"/></g><path d="M78 168l18-20 16 10 20-26 16 12 14-18" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linejoin="round"/><rect x="30" y="62" width="20" height="4" fill="var(--accent-on-ink)"/></svg>
+          </div>
+          <div class="card-cap"><span>02 · Build</span><span>Web_apps.svg</span></div>
+          <h3>Web apps</h3>
+          <p>Custom applications built around how your business actually works.</p>
+          <ul><li>Customer portals and dashboards</li><li>Booking, ordering and payments</li><li>Accounts and permissions</li><li>Connections to your existing tools</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="plate">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="28" y="54" width="48" height="34"/><rect x="124" y="54" width="48" height="34"/><rect x="76" y="152" width="48" height="34"/><path d="M76 71h48M152 88v40H100v24M52 88v40h48"/><circle cx="100" cy="128" r="6"/></g><path d="M116 67l8 4-8 4" fill="none" stroke="var(--accent-on-ink)" stroke-width="1.5"/><circle cx="100" cy="128" r="6" fill="var(--accent-on-ink)"/></svg>
+          </div>
+          <div class="card-cap"><span>03 · Build</span><span>Automation.svg</span></div>
+          <h3>Internal tools &amp; automation</h3>
+          <p>Take repetitive work off your team's week.</p>
+          <ul><li>Spreadsheets turned into simple apps</li><li>Automatic reports and reminders</li><li>Connecting email, CRM and accounting</li><li>Scripts for repetitive tasks</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="plate">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="34" y="96" width="104" height="68"/><path d="M22 172h128l-8 10H30z"/><rect x="150" y="112" width="30" height="58" rx="3"/><path d="M162 164h6"/><path d="M70 62a40 40 0 0 1 60 0M80 72a26 26 0 0 1 40 0M90 82a12 12 0 0 1 20 0"/></g><circle cx="100" cy="88" r="2.5" fill="var(--signal)"/><path d="M50 116h40M50 128h60" stroke="var(--accent-on-ink)" stroke-width="1.5"/></svg>
+          </div>
+          <div class="card-cap"><span>04 · Run</span><span>IT_setup.svg</span></div>
+          <h3>IT setup</h3>
+          <p>Devices, accounts, networks and security, set up properly from the start.</p>
+          <ul><li>New laptops and phones</li><li>Business email and accounts</li><li>Wi-Fi and network setup</li><li>Passwords, backups, security basics</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="plate">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><path d="M62 82a22 22 0 0 1 42-10 18 18 0 0 1 32 10 16 16 0 0 1-2 32H66a16 16 0 0 1-4-32z"/><rect x="48" y="132" width="104" height="22"/><rect x="48" y="160" width="104" height="22"/><rect x="48" y="188" width="104" height="22"/><path d="M100 114v18"/><path d="M60 143h30M60 171h30M60 199h30"/></g><circle cx="138" cy="143" r="2.5" fill="var(--signal)"/><circle cx="138" cy="171" r="2.5" fill="var(--signal)"/><circle cx="138" cy="199" r="2.5" fill="var(--accent-on-ink)"/></svg>
+          </div>
+          <div class="card-cap"><span>05 · Run</span><span>Cloud.svg</span></div>
+          <h3>Cloud &amp; hosting</h3>
+          <p>Reliable hosting and deployments, with costs you understand.</p>
+          <ul><li>Domains and DNS</li><li>Hosting and deployments</li><li>Automatic backups</li><li>Reviews of what you're paying for</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="plate">
+            <svg viewBox="0 0 200 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><rect x="24" y="60" width="152" height="104"/><path d="M84 164l-6 22h44l-6-22M70 186h60"/></g><path d="M34 118h34l8-24 12 44 10-30 8 10h60" fill="none" stroke="var(--signal)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M138 82l6 6 12-12" fill="none" stroke="var(--accent-on-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="card-cap"><span>06 · Run</span><span>Support.svg</span></div>
+          <h3>Support &amp; maintenance</h3>
+          <p>Updates, fixes, and someone to call when something breaks.</p>
+          <ul><li>Updates and security patches</li><li>Bug fixes</li><li>Keeping an eye on uptime</li><li>Help when something goes wrong</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 PROCESS -->
+    <section class="process band-paper lines" id="process" aria-labelledby="process-title">
+      <div class="section-bar"><span><b>06</b> / 07 · Process</span><span>Four steps</span></div>
+      <h2 class="visually-hidden" id="process-title">How a project runs</h2>
+      <p class="route" aria-hidden="true"><span>First email</span><span class="route-arrow"><i></i></span><span><em>live system</em></span></p>
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Talk</h3>
+          <p>Describe what you need. You'll get a reply with a few questions and a time for a short call.</p>
+          <p class="step-you"><b>Your part</b> One email</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Scope &amp; quote</h3>
+          <p>A written plan: what will be built, how long it takes and what it costs, agreed before work starts.</p>
+          <p class="step-you"><b>Your part</b> Say yes, or ask for changes</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Build</h3>
+          <p>Regular check-ins and working previews, so you see progress and can change direction early.</p>
+          <p class="step-you"><b>Your part</b> Feedback as it takes shape</p>
+        </li>
+        <li>
+          <span class="step-num">04</span>
+          <h3>Launch &amp; support</h3>
+          <p>Deployed, documented and handed over, with ongoing help for fixes and updates.</p>
+          <p class="step-you"><b>Your part</b> Use it</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 07 CONTACT -->
+    <section class="contact band-ink" id="contact" aria-labelledby="contact-title">
+      <div class="section-bar"><span><b>07</b> / 07 · Start a project</span><span>Two choices · one email</span></div>
+      <div class="contact-grid">
+        <div class="contact-intro">
+          <h2 id="contact-title">Tell Daulix what you need.<br><em>Get a plan back.</em></h2>
+          <p class="mono-note">Two quick choices · one email<br>Nothing to sign up for</p>
+          <div class="email-block">
+            <span class="mono-note">Or write directly</span>
+            <div class="email-row">
+              <a class="email-address" id="email-address" href="mailto:gurshaandaula810@gmail.com">gurshaandaula810@gmail.com</a>
+              <button class="copy-btn" type="button" id="copy-email" data-state="idle">
+                <span class="when-idle"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copy</span>
+                <span class="when-done"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Copied</span>
+              </button>
+            </div>
+            <p class="copy-error" id="copy-error" hidden>Couldn't copy automatically. The address is selected: press Ctrl+C (or ⌘C) to copy it.</p>
+          </div>
+        </div>
+
+        <form class="starter" id="starter" action="mailto:gurshaandaula810@gmail.com" method="get" novalidate>
+          <div class="starter-cap"><span>Project_starter</span><span>v1</span></div>
+          <fieldset>
+            <legend>What do you need help with? <small>Pick any</small></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="need" value="Website"><span>Website</span></label>
+              <label class="chip"><input type="checkbox" name="need" value="Web app"><span>Web app</span></label>
+              <label class="chip"><input type="checkbox" name="need" value="Automation"><span>Automation</span></label>
+              <label class="chip"><input type="checkbox" name="need" value="IT setup"><span>IT setup</span></label>
+              <label class="chip"><input type="checkbox" name="need" value="Cloud &amp; hosting"><span>Cloud &amp; hosting</span></label>
+              <label class="chip"><input type="checkbox" name="need" value="Support"><span>Support</span></label>
+              <label class="chip"><input type="checkbox" name="need" value="Not sure yet"><span>Not sure yet</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>When would you like to start? <small>Optional</small></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="when" value="As soon as possible"><span>As soon as possible</span></label>
+              <label class="chip"><input type="radio" name="when" value="In the next month or two"><span>Next month or two</span></label>
+              <label class="chip"><input type="radio" name="when" value="Just exploring"><span>Just exploring</span></label>
+            </div>
+          </fieldset>
+          <p class="starter-summary" id="starter-summary" aria-live="polite">Nothing picked yet. That's fine: you can explain everything in the email.</p>
+          <div class="starter-actions">
+            <button class="btn btn-ink" type="submit">Write the email <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <span class="mono-note">Opens your email app, filled in</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer band-ink">
+    <div class="meta-row footer-top">
+      <div><b>Daulix</b><span>Software &amp; IT services</span></div>
+      <div><b>Email</b><a href="mailto:gurshaandaula810@gmail.com">gurshaandaula810@gmail.com</a></div>
+      <div><b>Your time</b><span data-clock>--:--</span></div>
+      <div class="ta-r"><a href="#top"><b>Back to top</b><span>↑</span></a></div>
+    </div>
+    <div class="footer-word" aria-hidden="true"><span id="footer-word">DAULIX</span></div>
+    <div class="meta-row footer-bottom">
+      <div><span>© 2026 Daulix</span></div>
+      <div><span>Build · Run</span></div>
+      <div><span>Hand-built, no templates</span></div>
+      <div class="ta-r"><span>Made with care, not stock photos</span></div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
